@@ -254,8 +254,19 @@
 }
 
 .story-page .story-coming-soon {
+  position: fixed;
+  left: 50%;
+  bottom: 1.5rem;
+  transform: translateX(-50%);
+  z-index: 300;
+  padding: 0.55rem 1rem;
+  border: 1px solid var(--border2);
+  border-radius: 4px;
+  background: rgba(13, 11, 8, 0.96);
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.45);
   color: var(--gold2);
-  font-size: 0.7rem;
+  font-size: 0.85rem;
+  white-space: nowrap;
 }
 
 .story-page .nav-title {
@@ -768,27 +779,78 @@
   }
   .story-page .chapter-nav {
     padding: 0.6rem 1rem;
-    flex-wrap: wrap;
-    justify-content: center;
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    grid-template-rows: auto auto;
+    column-gap: 0.25rem;
+    row-gap: 0.35rem;
+    align-items: center;
   }
   .story-page .story-nav-content {
-    flex: 1 1 100%;
-    flex-wrap: wrap;
-    justify-content: center;
+    display: contents;
   }
   .story-page .story-nav-main {
-    align-items: center;
-    width: 100%;
-    flex-wrap: wrap;
-    justify-content: center;
+    display: contents;
   }
-  .story-page .story-tier-strip {
-    flex-wrap: wrap;
-    justify-content: center;
+  .story-page .story-title-link {
+    grid-column: 1;
+    grid-row: 1;
+    justify-self: start;
+    padding: 0.25rem 0.2rem;
+    white-space: nowrap;
+  }
+  .story-page .story-current-arc {
+    grid-column: 2;
+    grid-row: 1;
+    justify-self: center;
+    margin: 0;
+    font-size: 0.62rem;
+  }
+  .story-page .story-world-link {
+    grid-column: 3;
+    grid-row: 1;
+    justify-self: end;
+    padding: 0.25rem 0.15rem;
+    white-space: nowrap;
   }
   .story-page .story-nav-details {
-    flex-wrap: wrap;
+    display: contents;
+  }
+  .story-page .story-saga-detail,
+  .story-page .story-epic-detail {
+    display: none;
+  }
+  .story-page .story-tier-strip {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    width: 100%;
     justify-content: center;
+    flex-wrap: nowrap;
+    gap: 0.05rem;
+  }
+  .story-page .story-active-path {
+    font-size: 0.62rem;
+    letter-spacing: 0;
+  }
+  .story-page .story-previous-arc,
+  .story-page .chapter-list .ch-btn,
+  .story-page .story-tier-options .ch-btn {
+    padding: 0.2rem 0.25rem;
+    font-size: 0.58rem;
+    letter-spacing: 0;
+  }
+  .story-page .chapter-list .ch-btn:nth-child(n + 4) {
+    display: none;
+  }
+  .story-page .story-tier-epics .ch-btn:nth-child(n + 3) {
+    display: none;
+  }
+  .story-page .story-tier-options {
+    gap: 0;
+  }
+  .story-page .chapter-list {
+    gap: 0;
+    flex: 0 0 auto;
   }
   .story-page .world-intro {
     padding: 2rem 1.5rem;

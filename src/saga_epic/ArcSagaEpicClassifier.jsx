@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 
 // Edit these entries to name tiers and add upcoming arcs, sagas, or epics.
 // Arc numbers here must match arcInfo.number in each Arc JSX file.
@@ -53,6 +53,11 @@ export default function ArcSagaEpicClassifier({
   chapterNavigation,
 }) {
   const [notice, setNotice] = useState('');
+  useEffect(() => {
+    if (!notice) return undefined;
+    const timer = window.setTimeout(() => setNotice(''), 2400);
+    return () => window.clearTimeout(timer);
+  }, [notice]);
   const findArc = (number) => arcInfos.find((arcInfo) => arcInfo.number === number);
   const selectArc = (item) => {
     const arcInfo = findArc(item.number);
@@ -83,8 +88,8 @@ export default function ArcSagaEpicClassifier({
   return (
     <div className="story-nav-content">
       <div className="story-nav-main">
+        <div className="story-current-arc">Arc {currentArcInfo.number}: {currentArcName}</div>
         <div className="story-tier-strip">
-          <div className="story-current-arc">Arc {currentArcInfo.number}: {currentArcName}</div>
           {previousArc && (
             <button
               className="ch-btn story-previous-arc"
@@ -101,35 +106,41 @@ export default function ArcSagaEpicClassifier({
             {chapterNavigation}
           </div>
           <div className="story-tier-options">
-            <TierButtons
-              items={storyHierarchy.arcs}
-              activeNumber={currentArcInfo.number}
-              limit={3}
-              prefix="A"
-              onChoose={selectArc}
-              omitNumber={previousArc?.number}
-            />
-            <TierButtons
-              items={storyHierarchy.sagas}
-              activeNumber={currentArcInfo.saga}
-              limit={3}
-              prefix="S"
-              onChoose={(item) => selectGroup(item, 'saga')}
-            />
-            <TierButtons
-              items={storyHierarchy.epics}
-              activeNumber={currentArcInfo.epic}
-              limit={5}
-              prefix="E"
-              onChoose={(item) => selectGroup(item, 'epic')}
-            />
+            <span className="story-tier-arcs">
+              <TierButtons
+                items={storyHierarchy.arcs}
+                activeNumber={currentArcInfo.number}
+                limit={3}
+                prefix="A"
+                onChoose={selectArc}
+                omitNumber={previousArc?.number}
+              />
+            </span>
+            <span className="story-tier-sagas">
+              <TierButtons
+                items={storyHierarchy.sagas}
+                activeNumber={currentArcInfo.saga}
+                limit={3}
+                prefix="S"
+                onChoose={(item) => selectGroup(item, 'saga')}
+              />
+            </span>
+            <span className="story-tier-epics">
+              <TierButtons
+                items={storyHierarchy.epics}
+                activeNumber={currentArcInfo.epic}
+                limit={5}
+                prefix="E"
+                onChoose={(item) => selectGroup(item, 'epic')}
+              />
+            </span>
           </div>
         </div>
-        {notice && <span className="story-coming-soon" role="status">{notice}</span>}
+        {notice && <div className="story-coming-soon" role="status">{notice}</div>}
       </div>
       <div className="story-nav-details">
-        <span>Saga {currentArcInfo.saga}: {currentSaga?.name || 'Coming Soon'}</span>
-        <span>Epic {currentArcInfo.epic}: {currentEpic?.name || 'Coming Soon'}</span>
+        <span className="story-saga-detail">Saga {currentArcInfo.saga}: {currentSaga?.name || 'Coming Soon'}</span>
+        <span className="story-epic-detail">Epic {currentArcInfo.epic}: {currentEpic?.name || 'Coming Soon'}</span>
         <button className="ch-btn story-world-link" onClick={onNavigateWorld}>World Wiki ↗</button>
       </div>
     </div>
