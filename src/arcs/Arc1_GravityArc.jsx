@@ -941,19 +941,18 @@ export const chapters = [
           <p>The streets had grown busier by the time he reached the south gate. Vendors called over the crowd, wheels clattered on stone, and high above, a cargo platform drifted between two buildings, dragging a slow-moving shadow across the road.</p>
           <p>Near the gate, drivers were gathering passengers and shouting their destinations. Horse carts stood beside sturdier wagons drawn by drakks — broad-backed, scaled beasts with powerful legs and short, blunt horns. Some of the wagons were polished and well kept, with company names painted along their sides. Others had clearly seen years of road dust.</p>
           <p>Zillian was reading the signs when a commotion broke out beside one narrow, battered cart.</p>
-          <p>Three men had cornered its driver against the wheel. One shoved him back against the spokes while another kicked his pack into the dirt. The drakk harnessed to the cart strained and stamped, its long neck twisting anxiously against the reins.</p>
+          <p> Three men had cornered its driver against the wheel. One shoved him back against the spokes while another kicked his pack into the dirt. The drakk harnessed to the cart strained and stamped, its long neck twisting anxiously against the reins.</p>
           <p>"Think you can steal our fares with your cheap rides?" one of the men snapped.</p>
-          <p>The driver tried to push himself upright. A blow sent him back down.</p>
+          <p>The driver tried to push himself upright. A blow sent him back down. Zillian started toward them, not rushing, one hand closing around the sword's hilt.</p>
           <p>"Ah," said the sword, with unmistakable interest. "Finally. Something to do."</p>
-          <p>"No," Zillian murmured, and started forward anyway, one hand resting flat on the hilt to keep it quiet.</p>
-          <p>"Enough."</p>
-          <p>The men turned. One of them looked him over — the guild card at his belt, the sword, the travel pack — and gave a dismissive snort.</p>
-          <p>"Mind your business, boy."</p>
-          <p>Zillian looked at the man on the ground, then at the drakk, restless but holding its place beside the cart. It had not bolted. It had not kicked anyone, either, though it plainly could have.</p>
-          <p>"It's my business now."</p>
-          <p>For a moment, the men seemed to weigh whether the trouble was worth it. They took in his height, the sword, the way he had not moved back. One spat near the driver's feet, and then all three retreated, muttering, to the polished wagons on the far side of the road.</p>
-          <p>Zillian waited until they were gone before offering the driver a hand.</p>
-          <p>The man took it. He was bruised and trembling with exhaustion, but he got to his feet. His cart listed slightly to one side, its boards weathered, its wheels mismatched. The drakk lowered its head and nudged his shoulder, a surprisingly gentle gesture from something so heavily armoured.</p>
+          <p>"No," Zillian murmured, and drew the blade as he closed the distance.</p>
+          <p>He reached them while they were still striking the driver. Before the nearest man could turn, Zillian set the sword's edge against the side of his neck.</p>
+          <p>The blows stopped. The man went rigid. His companions backed away, hands lifting.</p>
+          <p>"Hey, adventurer," one said, his voice suddenly careful. "We'll leave him. Just let him go."</p>
+          <p>"Drop what you've got and step away from him."</p>
+          <p>The man at the blade swallowed and nodded. Zillian lowered the sword enough for him to move. The three men backed off, then turned and hurried toward the polished wagons without another word.</p>
+          <p>Zillian watched them go. Only when they had disappeared into the crowd did he crouch beside the driver and offer him a hand.</p>
+          <p>The man took it. He was bruised and trembling with exhaustion, but Zillian helped him get to his feet. His cart listed slightly to one side, its boards weathered, its wheels mismatched. The drakk lowered its head and nudged his shoulder, a surprisingly gentle gesture from something so heavily armoured.</p>
           <p>"You all right?"</p>
           <p>"I've been worse." The driver brushed dust from his coat, plainly embarrassed. "Thank you. You didn't have to—"</p>
           <p>"You don't need to explain." Zillian glanced down the western road, then at the notice in his hand. "I'm heading west, to a settlement along the way. Can you take me?"</p>
@@ -967,10 +966,131 @@ export const chapters = [
           <div className="scene-break">✦ ✦ ✦</div>
           <p>They left the city behind in stages. First the walls, then the last scatter of rooftops, then the hills that rolled up to swallow Eleris whole until only the faint turning of the Spire's rings could be seen above them, catching the light long after everything else had gone.</p>
           <p>Odell talked less than Zillian had expected. He seemed to be a man who had spent so many years alone on this road that conversation had become something he approached carefully, like a stream he was not sure would hold his weight. But somewhere past the third milestone, he began to loosen. He told Zillian that Pebble had been a runt, passed over by the big companies, bought for a pittance; that the larger wagons had never forgiven him for taking their eastern fares; that he did not mind. The road was long enough for everyone, he said. It was the people who made it narrow.</p>
+          <p>“I like hearing adventurers talk about the places they've been,” Odell said. “Every story makes the world feel a little bigger.”</p>
           <p>Zillian listened, one hand resting on the hilt of the sword, the other loosely at his chest where the locket lay warm against his skin.</p>
           <p>The fields grew wider, the sky larger. Somewhere ahead, past the hills, farms were being broken open by things wrapped in smoke, and a guard post was running short of people to hold it. He turned the notice over once more in his mind, the list of fences and overturned carts and one injured farmer, and tried not to think too hard about what else it might not be telling him.</p>
           <p>Behind them, Eleris faded into a smudge on the horizon.</p>
           <p>Ahead, the road opened beneath a wide, bright sky, and the old cart rattled on toward the sunset, carrying him west.</p>
+      </div>
+    )
+  },
+  {
+    id: 'ch11',
+    number: 11,
+    numberText: "Chapter Eleven",
+    title: "Four Moons Over the Road",
+    epigraph: "",
+    sideImages: [],
+    content: () => (
+      <div className="prose">
+          <p>They travelled until the sunset had thinned to a narrow band of copper behind the hills.</p>
+          <p>For a while, the road held the last of the day in its dust. Pebble's quick, steady steps sent little clouds drifting behind the cart, and the wheels kept up a familiar clatter over the ruts. The fields on either side darkened from green to blue, then to a deeper shade that seemed to swallow the fences and scattered trees one by one.</p>
+          <p>Zillian sat on the back bench with the mission notice folded in his pocket. The settlement was still some distance away. They had passed no one for nearly an hour, only a pair of empty wagons heading toward the city and a shepherd guiding his animals home before nightfall.</p>
+          <p>Odell kept one hand on the reins. He hummed now and then, never quite the same tune twice. Pebble's ears flicked at every sound, and the drakk's broad tail swung behind him with the easy rhythm of a creature who knew the road better than its map.</p>
+          <p>“Does he always move this quickly?” Zillian asked.</p>
+          <p>“When he wants to.” Odell gave the reins a small adjustment. “Some drakks pull harder. Pebble just likes getting somewhere. You can tell the difference if you watch his ears. When they're forward, he has a destination in mind. When they start wandering, he'd rather stop and eat every bush we pass.”</p>
+          <p>Pebble's ears turned toward a clump of roadside grass.</p>
+          <p>“He's considering it,” Odell said.</p>
+          <p>“Does he ever win?”</p>
+          <p>“Every time I let him.”</p>
+          <p>The last colour left the horizon. The road became a pale strip under the dark, and the first stars appeared, scattered in a sweep above the hills. Zillian leaned back to look. He had seen stars before, but here they seemed brighter and less crowded by the city. The night stretched wider than the window of his inn had allowed him to imagine.</p>
+          <p>Then the moons rose.</p>
+          <p>One appeared first, large and white, lifting above the ridge with a faint silver glow along its crescent edge. Three smaller crescents followed: one red as a banked coal, one blue, and one green. They hung around the great white moon, each a slender curve of colour against the darkening sky.</p>
+          <p>He sat forward, the sight catching him so completely that for a moment he forgot the cart was moving.</p>
+          <p>“Those are beautiful,” he said.</p>
+          <p>Odell glanced up, then smiled at the sky. “You haven't seen them in a while, have you?”</p>
+          <p>“Not these. There were a few nights without any moon at all. I thought they might stay gone longer.”</p>
+          <p>“They do that. A few moonless nights, then they come back like nothing happened.” Odell tipped his chin toward the largest. “The white one is the big moon. The red, blue, and green ones are smaller. They circle around it—or that's how it looks from here, anyway.”</p>
+          <p>“Does each colour mean something?”</p>
+          <p>“Depends who you ask.” He steered around a rut. “Some say red is for battle, blue for deep water, green for the growing season. My mother said the white moon keeps an eye on the other three so they don't wander too far.”</p>
+          <p>“Did you believe her?”</p>
+          <p>“When I was little, I believed the moon could hear me if I talked loudly enough.” Odell gave an embarrassed shrug. “I used to tell it all the things I couldn't tell my father. I suppose I still like the idea that something is listening.”</p>
+          <p>Zillian kept looking upward. The crescent moons were delicate against the dark, each a curved sliver with its own quiet colour. The red one looked almost warm. The blue moon seemed colder than the stars around it, and the green one had a softness that reminded him of light filtering through leaves. The great white moon held them all in its pale glow.</p>
+          <p>“They look close enough to touch,” he said.</p>
+          <p>“That's how the sky tricks you.”</p>
+          <p>For several minutes, they rode without speaking. Pebble's footfalls and the creak of the cart filled the silence. The night air cooled against Zillian's face, carrying the smell of grass and dry earth. Somewhere far off, an animal called once and fell quiet.</p>
+          <p>“You like adventurers, don't you?” Zillian asked.</p>
+          <p>Odell glanced back at him. “What makes you say that?”</p>
+          <p>“You said you liked hearing about the places they go. And you seem to know a lot of their stories.”</p>
+          <p>“I do like them.” Odell looked ahead again. “They come through with mud on their boots and strange things in their packs. They talk about places I might never see. Some are loud, some are quiet, some are so sure of themselves you wonder how they stay alive. But they're always going somewhere.”</p>
+          <p>“Is that why you started driving?”</p>
+          <p>“Partly. A drakk-cart lets me travel without pretending to be something I'm not.” He gave a small laugh. “I can take people where they need to go, and hear what they saw when they get back. For a while, that was enough.”</p>
+          <p>He let the reins slide a little through his hands as Pebble settled into the dark road.</p>
+          <p>“So what made you take up adventuring?” Odell asked after a moment. “Coins?”</p>
+          <p>Zillian looked past the road and toward the hills, where the pale moonlight rested on the ridgelines. He thought of the places he had left behind, the places he had only seen in stories, and the questions that seemed to follow him no matter where he went.</p>
+          <p>“I wanted to be able to go wherever the road leads,” he said. “See places I've never seen. Find the truth and the mysteries the world holds.”</p>
+          <p>Odell gave a small nod, as if that answer made sense. “Best reason I've heard all week.”</p>
+          <p>“What was the worst?”</p>
+          <p>“A man who said he wanted to become famous enough that nobody could make him pay for his drinks.”</p>
+          <p>“Did it work?”</p>
+          <p>“He became famous. The taverns still made him pay.”</p>
+          <p>Zillian laughed, and Odell joined him. Pebble snorted as if he had heard the story before and found the ending predictable.</p>
+          <p>The road began to climb. The cart slowed as Pebble leaned into the harness, hooves finding purchase on the stony slope. They passed a weather-worn marker whose painted lettering had almost disappeared. Odell said the next village was too far to reach before midnight, and they would be better off finding a safe place to stop than pushing Pebble through the dark.</p>
+          <p>“How do you know where to camp?” Zillian asked.</p>
+          <p>“You look for three things: somewhere dry, somewhere the wind can't come at you from every side, and a place Pebble won't decide to eat in the middle of the night.” He glanced at the drakk. “The third one is the hardest.”</p>
+          <p>They left the road and followed a narrow track between low trees. Odell guided the cart toward a huge slab of rock jutting from the slope. It leaned over one side of a shallow hollow, its broad face forming a natural roof. The ground beneath it was dry, protected from the weather, and open enough to turn the cart around.</p>
+          <p>“Here?”</p>
+          <p>“I've stopped here before. The rock keeps most of the wind off, and nothing larger than a fox has bothered us.” Odell studied the slope above them. “Besides, Pebble likes it.”</p>
+          <p>The drakk had already lowered his head to sniff at the ground.</p>
+          <p>“He has excellent judgment,” Odell added.</p>
+          <p>They unhitched Pebble and tied him to a sturdy tree a little way from the cart, where he could reach a patch of grass without wandering into the road. Odell checked the harness for rub marks and ran a hand along the drakk's shoulder, speaking to him in a low voice. Pebble leaned into the touch, then returned to his grass.</p>
+          <p>Zillian helped unload the cart. They carried a rolled canvas and a few poles beneath the rock overhang, then pitched a small tent against the sheltered wall. It was old and patched at the corners, but Odell knew exactly how to set it so the canvas held firm. Zillian held one end while Odell tied the ropes, and together they pulled the fabric taut.</p>
+          <p>“You have done this a lot,” Zillian said.</p>
+          <p>“More nights than I can count.” Odell tested a knot. “The trick is to make the tent boring. If it flaps, you won't sleep. If it leaks, you'll remember it all morning. If it falls on you, you get to explain to Pebble why you were yelling.”</p>
+          <p>“Does he help?”</p>
+          <p>“He watches. Very seriously.”</p>
+          <p>Once the tent was up, they gathered a few fallen branches and built a small fire in a ring of stones. Odell kept the flames modest, just enough to cook and warm their hands. Zillian brought out the food he'd packed in the city: bread, dried fruit, and a twist of smoked meat. Odell added a handful of roots and a small pouch of seasoning from his own supplies.</p>
+          <p>“You carry all this in that cart?”</p>
+          <p>“You learn what matters when you spend your life on the road. Food, rope, a spare wheel-pin, something to mend a harness, and a blanket that doesn't mind getting wet.” He stirred the pot over the fire. “Everything else is a luxury until it isn't.”</p>
+          <p>They ate beneath the stone roof, the firelight shifting across its underside. Outside their little shelter, the landscape had disappeared into darkness. Above the lip of the rock, the four crescent moons crossed the open sky, bright enough to outline the tent and the cart in silver, red, blue, and green.</p>
+          <p>The sword at Zillian's hip had been quiet for most of the journey. Now it spoke from its sheath.</p>
+          <p>“I was promised adventure,” it said. “So far, I've had a bumpy ride and a view of the sky.”</p>
+          <p>“We left this morning,” Zillian replied.</p>
+          <p>“And yet I have already spent a whole day listening to a drakk breathe.”</p>
+          <p>“Pebble's good company.”</p>
+          <p>“He has not said a word.”</p>
+          <p>“That might be why.”</p>
+          <p>Odell looked between them, trying to decide whether the sword was speaking or Zillian was answering it out of habit. He settled on asking, “Does it always complain?”</p>
+          <p>“Only when it has something to complain about,” Zillian said.</p>
+          <p>“That would be constantly,” the sword muttered.</p>
+          <p>Odell smiled down at his bowl. “I suppose a talking sword would have a lot to say about travelling.”</p>
+          <p>“At last,” said the sword. “Someone understands me.”</p>
+          <p>They finished their meal and let the fire burn lower. Zillian leaned back against the stone and watched sparks rise, briefly bright, then gone. The moons had climbed higher. A thin cloud passed in front of the green crescent, dimming it, while the white moon remained clear.</p>
+          <p>Odell gathered the bowls and cleaned them with a little water from a skin. He seemed quieter now, the easy talk of the road giving way to something he had been carrying beneath it.</p>
+          <p>“I should tell you something,” he said.</p>
+          <p>Zillian waited.</p>
+          <p>“I don't have anywhere else to go.” Odell kept his eyes on the bowl in his hands. “This road is the only life I know. The town I grew up in is behind us, and I never really fit there after I left. I thought I could make a living driving passengers. I still think I can, but...”</p>
+          <p>He glanced toward Pebble, whose silhouette was just visible beyond the firelight.</p>
+          <p>“The men at the gate made it clear what they think of me. They have company wagons, proper carts, connections. I have an old cart and a drakk people said wouldn't grow big enough to pull one.” He paused. “I was going to leave Eleris anyway. I just hadn't decided where.”</p>
+          <p>“You don't have to come with me,” Zillian said. “I took you on because I needed a ride. You can drop me at the settlement and go wherever you want.”</p>
+          <p>“I know.” Odell set the bowl aside. “That's why I want to ask. You said you want to follow the road, see what's out there, and find the world's mysteries. I like adventurers because they go places. Maybe I'd like to go with one, instead of just carrying them there and turning back.”</p>
+          <p>Zillian looked at him. “You want to travel with me?”</p>
+          <p>“If you'll have me.” Odell hesitated, then added, “You can call me your driver if you like. Or your guide. I don't need a grand title. I just need somewhere to go, and your road sounds better than mine did this morning.”</p>
+          <p>He lowered his gaze, gathering the courage to say the rest.</p>
+          <p>“If you accept me, I'll go where you go, Master.”</p>
+          <p>The word sat between them, more serious than Odell seemed to want it to be.</p>
+          <p>Zillian looked down at the fire. He had never asked anyone to follow him. He wasn't sure he knew where he was going himself. There were roads he wanted to see and mysteries he wanted to uncover, but no map that promised he would find what he was looking for.</p>
+          <p>“You don't have to call me that,” he said.</p>
+          <p>“Then what should I call you?”</p>
+          <p>“Zillian is fine.”</p>
+          <p>“All right, Zillian.” Odell nodded, accepting the correction. “But I still want to come.”</p>
+          <p>Zillian met his eyes. “Then come. We can travel together. I can't promise the road will be easy, or that I'll know where it leads. But if you want to see what's out there, you're welcome beside me.”</p>
+          <p>Odell's shoulders relaxed. He gave a small breath of a laugh, as if he had not realised how tense he had been. “That's enough.”</p>
+          <p>“We should talk about what that means in the morning,” Zillian said. “The cart, the mission, how we handle things on the road.”</p>
+          <p>“Of course. I didn't mean to make it sound like I expected you to decide my whole life tonight.”</p>
+          <p>“You asked me to be your master.”</p>
+          <p>“I did.” Odell rubbed the back of his neck. “It sounded more certain when I said it in my head.”</p>
+          <p>“Let's start with travelling together. We can figure out the rest as we go.”</p>
+          <p>“That sounds fair.”</p>
+          <p>The sword gave a faint click within its sheath. “I would like it noted that I have not agreed to become anyone's second-in-command.”</p>
+          <p>“Nobody asked you,” Zillian said.</p>
+          <p>“Good.”</p>
+          <p>Odell laughed again, this time without holding it back.</p>
+          <p>They banked the fire until only a low bed of embers remained. Odell checked Pebble once more, made sure the cart was secure, and pulled the tent flap closed against the cold. Zillian settled near the entrance with his pack close at hand. The locket rested against his chest, its familiar weight a quiet reminder of the journey that had brought him here.</p>
+          <p>Outside, the four moons moved through the clear sky. Their crescents had risen above the dark line of the hills, returned after several nights away. The white one shone over the road; the three smaller moons kept their coloured watch beside it.</p>
+          <p>Zillian listened to the wind passing over the stone and the soft shift of Pebble settling down for the night. Somewhere beyond the hills, the settlement waited, along with the creatures the guild had asked him to control. He would meet that road in the morning.</p>
+          <p>For now, there was a roof of stone above them, a little warmth from the dying fire, and the steady breathing of two companions who had not been travelling together a day ago.</p>
+          <p>He closed his eyes beneath the four moons and let the night carry him into sleep.</p>
       </div>
     )
   }
