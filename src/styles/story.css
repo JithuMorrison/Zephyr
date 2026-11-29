@@ -24,7 +24,7 @@
   font-size: 18px;
   line-height: 1.85;
   font-weight: 300;
-  overflow-x: hidden;
+  overflow-x: clip;
   min-height: 100vh;
 }
 
@@ -181,8 +181,81 @@
   padding: 0.75rem 2rem;
   display: flex;
   align-items: center;
+  justify-content: flex-start;
+  gap: 1rem;
+}
+
+.story-page .story-title-link {
+  flex: 0 0 auto;
+}
+
+.story-page .story-nav-content {
+  min-width: 0;
+  flex: 1;
+  display: flex;
+  align-items: center;
   justify-content: space-between;
   gap: 1rem;
+}
+
+.story-page .story-nav-main {
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.story-page .story-current-arc {
+  color: var(--gold);
+  font-family: "Cinzel Decorative", serif;
+  font-size: 0.68rem;
+  letter-spacing: 0.02em;
+  line-height: 1.2;
+  white-space: nowrap;
+  margin-right: 0.85rem;
+}
+
+.story-page .story-tier-strip,
+.story-page .story-tier-options,
+.story-page .story-nav-details {
+  display: flex;
+  align-items: center;
+}
+
+.story-page .story-tier-strip {
+  gap: 0.15rem;
+}
+
+.story-page .story-active-path {
+  color: var(--gold2);
+  font-family: "Cinzel Decorative", serif;
+  font-size: 0.78rem;
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+}
+
+.story-page .story-previous-arc {
+  color: var(--text2);
+  font-size: 0.7rem;
+}
+
+.story-page .story-tier-options {
+  gap: 0;
+  white-space: nowrap;
+}
+
+.story-page .story-nav-details {
+  flex: 0 0 auto;
+  gap: 0.85rem;
+  color: var(--text2);
+  font-size: 0.7rem;
+  white-space: nowrap;
+}
+
+.story-page .story-coming-soon {
+  color: var(--gold2);
+  font-size: 0.7rem;
 }
 
 .story-page .nav-title {
@@ -193,10 +266,36 @@
   white-space: nowrap;
 }
 
+.story-page .story-classifier {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  flex: 0 0 auto;
+}
+
+.story-page .story-tier {
+  display: flex;
+  align-items: center;
+  gap: 0.15rem;
+}
+
+.story-page .story-tier-label {
+  color: var(--text3);
+  font-family: "Cinzel Decorative", serif;
+  font-size: 0.55rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.story-page .story-tier-options {
+  display: flex;
+  gap: 0.05rem;
+}
+
 .story-page .chapter-list {
   display: flex;
-  gap: 0.25rem;
-  flex-wrap: wrap;
+  gap: 0.05rem;
+  flex-wrap: nowrap;
   justify-content: center;
 }
 
@@ -669,6 +768,27 @@
   }
   .story-page .chapter-nav {
     padding: 0.6rem 1rem;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .story-page .story-nav-content {
+    flex: 1 1 100%;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .story-page .story-nav-main {
+    align-items: center;
+    width: 100%;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .story-page .story-tier-strip {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .story-page .story-nav-details {
+    flex-wrap: wrap;
+    justify-content: center;
   }
   .story-page .world-intro {
     padding: 2rem 1.5rem;

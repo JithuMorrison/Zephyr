@@ -2,6 +2,8 @@ import React from 'react';
 
 export const arcInfo = {
   number: 15,
+  saga: 1,
+  epic: 1,
   name: 'The Halwen Spiral',
   storyTitle: 'The Legend of Seven Colours',
   subtitle: 'Blood calls the darkness. The darkness answers.',

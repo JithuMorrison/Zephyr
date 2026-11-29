@@ -3,14 +3,27 @@ import { useNavigate } from 'react-router-dom';
 import TitleScreen from '../components/story/TitleScreen';
 import ChapterReader from '../components/story/ChapterReader';
 import EntityLinkDialog from '../components/story/EntityLinkDialog';
+import ArcSagaEpicClassifier from '../saga_epic/ArcSagaEpicClassifier';
 import { arcInfo as gravityArcInfo, chapters as gravityChapters, worldIntro as GravityWorldIntro } from '../arcs/Arc1_GravityArc';
 import { arcInfo as halwenArcInfo, chapters as halwenChapters } from '../arcs/Arc15_HalwenSpiral';
+import { arcInfo as testArcInfo, chapters as testArcChapters } from '../arcs/Arc2_TestArc';
 import '../styles/story.css';
 
 const arcChapters = [
   ...gravityChapters.map((chapter) => ({ ...chapter, arcInfo: gravityArcInfo })),
+  ...testArcChapters.map((chapter) => ({ ...chapter, arcInfo: testArcInfo })),
   ...halwenChapters.map((chapter) => ({ ...chapter, arcInfo: halwenArcInfo })),
 ];
+const arcInfos = [...new Map(arcChapters.map((chapter) => [chapter.arcInfo.number, chapter.arcInfo])).values()];
+const arcGroups = arcChapters.reduce((groups, chapter, index) => {
+  const lastGroup = groups[groups.length - 1];
+  if (lastGroup?.arcInfo === chapter.arcInfo) {
+    lastGroup.indices.push(index);
+  } else {
+    groups.push({ arcInfo: chapter.arcInfo, indices: [index] });
+  }
+  return groups;
+}, []);
 const StoryPage = () => {
   const navigate = useNavigate();
   const [started, setStarted] = useState(false);
@@ -75,28 +88,38 @@ const StoryPage = () => {
   }
 
   const currentChapter = arcChapters[currentChapterIdx];
+  const currentArc = arcGroups.find((group) => group.arcInfo === currentChapter.arcInfo);
+  const chapterInArc = currentArc.indices.indexOf(currentChapterIdx);
+  const chapterWindowStart = Math.max(0, Math.min(chapterInArc - 2, currentArc.indices.length - 5));
+  const visibleChapterIndices = currentArc.indices.slice(chapterWindowStart, chapterWindowStart + 5);
 
   return (
     <div className="story-page">
       <nav className="chapter-nav">
-        <button className="ch-btn" onClick={() => setStarted(false)} style={{marginRight: '1rem'}}>
+        <button className="ch-btn story-title-link" onClick={() => setStarted(false)}>
           ← Title
         </button>
-        <div className="nav-title">{currentChapter.arcInfo.name}</div>
-        <div className="chapter-list">
-          {arcChapters.map((ch, i) => (
-            <button
-              key={`${i}-${ch.id || ch.number}`}
-              className={`ch-btn ${i === currentChapterIdx ? 'active' : ''}`}
-              onClick={() => setCurrentChapterIdx(i)}
-            >
-              {ch.number}
-            </button>
-          ))}
-        </div>
-        <button className="ch-btn" onClick={() => navigate('/world')} style={{ marginLeft: 'auto' }}>
-          World Wiki ↗
-        </button>
+        <ArcSagaEpicClassifier
+          arcInfos={arcInfos}
+          currentArcInfo={currentChapter.arcInfo}
+          chapterNavigation={visibleChapterIndices.map((i) => {
+            const ch = arcChapters[i];
+            return (
+              <button
+                key={`${i}-${ch.id || ch.number}`}
+                className={`ch-btn ${i === currentChapterIdx ? 'active' : ''}`}
+                onClick={() => setCurrentChapterIdx(i)}
+              >
+                {ch.number}
+              </button>
+            );
+          })}
+          onSelectArc={(arcInfo) => {
+            const firstChapterIndex = arcChapters.findIndex((chapter) => chapter.arcInfo.number === arcInfo.number);
+            if (firstChapterIndex >= 0) setCurrentChapterIdx(firstChapterIndex);
+          }}
+          onNavigateWorld={() => navigate('/world')}
+        />
       </nav>
 
       <main className="novel-body">

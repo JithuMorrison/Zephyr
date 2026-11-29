@@ -2,6 +2,8 @@ import React from 'react';
 
 export const arcInfo = {
   number: 1,
+  saga: 1,
+  epic: 1,
   name: 'Gravity Arc',
   storyTitle: 'The Legend of Seven Colours',
   subtitle: 'Beyond the edge of every map, seven colours wait.',
