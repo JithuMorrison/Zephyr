@@ -1018,7 +1018,7 @@ export const chapters = [
           <p>He let the reins slide a little through his hands as Pebble settled into the dark road.</p>
           <p>“So what made you take up adventuring?” Odell asked after a moment. “Coins?”</p>
           <p>Zillian looked past the road and toward the hills, where the pale moonlight rested on the ridgelines. He thought of the places he had left behind, the places he had only seen in stories, and the questions that seemed to follow him no matter where he went.</p>
-          <p>“I wanted to be able to go wherever the road leads,” he said. “See places I've never seen. Find the truth and the mysteries the world holds.”</p>
+          <p>“I wanted the freedom to follow wherever the road leads,” he said. “To explore places I've never seen and uncover the truths and mysteries the world holds.”</p>
           <p>Odell gave a small nod, as if that answer made sense. “Best reason I've heard all week.”</p>
           <p>“What was the worst?”</p>
           <p>“A man who said he wanted to become famous enough that nobody could make him pay for his drinks.”</p>
