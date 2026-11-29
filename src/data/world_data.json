@@ -717,6 +717,28 @@
       "description": "Ha",
       "type": "NPC",
       "race": "Human"
+    },
+    {
+      "id": "monster-drakk",
+      "name": "Drakk",
+      "category": "monsters",
+      "description": "",
+      "type": "Domestic",
+      "location": "",
+      "tags": [],
+      "img": "",
+      "sections": [
+        {
+          "heading": "Description",
+          "content": ""
+        },
+        {
+          "heading": "Abilities",
+          "content": "",
+          "blocks": []
+        }
+      ],
+      "links": []
     }
   ],
   "subfolders": {

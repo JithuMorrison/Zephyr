@@ -866,5 +866,112 @@ export const chapters = [
           <p>"We'll see," Zillian said, and found, walking back out into the ordinary noise of the market with a curse sword at his hip and a locket against his chest, that for the first time since reading that newspaper, he didn't feel like he needed to file anything away at all.</p>
       </div>
     )
+  },
+  {
+    id: 'ch10',
+    number: 10,
+    numberText: "Chapter Ten",
+    title: "The Road Out",
+    epigraph: "",
+    sideImages: [],
+    content: () => (
+      <div className="prose">
+          <p>Zillian lifted one hand toward the window and watched the morning through the gaps between his fingers.</p>
+          <p>A few birds were crossing the pale sky, wings flashing as they slipped between the rooftops. Others had settled on the ledge outside, hopping along the stone and chirping over one another as though the city below had been built for their benefit. They scattered the moment he swung out of bed and came to the glass.</p>
+          <p>He pushed the window open and leaned out into the cool air.</p>
+          <p>Eleris was already awake. Carts rattled over the uneven streets. Porters called to one another beneath drifting cargo, shopkeepers hauled up their shutters, and the first customers threaded into the market with the unhurried air of people who had done this every morning of their lives. The air carried warm bread, damp stone, and the salt of the harbour.</p>
+          <p>He watched for a while, letting the noise settle around him. It struck him, faintly, that he had begun to recognise it — the wheel that complained at the same corner every morning, the baker's boy who sang off-key — and that he could not remember deciding to.</p>
+          <p>Then he saw Melena.</p>
+          <p>She was crossing the square below with a folder tucked under one arm. She glanced up, noticed him at the window, and raised a hand in greeting. Zillian lifted his own. She pointed toward the street, then crooked a finger at him: down here.</p>
+          <p>He dressed, fastened the locket beneath his shirt, and settled the dark sword at his hip. Before leaving, he took one last look around the little room. It had been a place to sleep, nothing more, but it had given him a few quiet nights in a city that rarely seemed to pause for anyone.</p>
+          <p>"Leaving already?" the sword murmured. "And here I was getting used to the view."</p>
+          <p>"You're a sword. You don't have a view."</p>
+          <p>"I have opinions. They are very similar."</p>
+          <p>Downstairs, he settled the rest of his bill with the innkeeper and returned the key. She marked the payment in her ledger without looking up, the same way she had the first night.</p>
+          <p>"Moving on?"</p>
+          <p>"Looks that way."</p>
+          <p>"Most do." She glanced at the sword, then at him, and something in her face softened by a fraction. "Room'll be here if you come back. The guild rate still applies."</p>
+          <p>Outside, Melena was waiting beside the entrance, looking faintly amused.</p>
+          <p>"Is this where you've been staying?"</p>
+          <p>"Since I arrived."</p>
+          <p>"I wondered. You vanished into the city after the vein report. I haven't seen you since."</p>
+          <p>"I had a few things to take care of."</p>
+          <p>Her eyes dropped to the sword. "So I see. Walk with me."</p>
+          <div className="scene-break">✦ ✦ ✦</div>
+          <p>They joined the current of people flowing toward the guild quarter. Melena asked after the locket, and Zillian showed her the silverwork briefly, keeping the shard itself tucked safely out of sight. She turned it once in the light, approved of the craftsmanship with a small nod, and asked how he was getting on with the sword.</p>
+          <p>"It talks more than I expected."</p>
+          <p>"Most people say that about their first sword."</p>
+          <p>"Do most first swords answer back?"</p>
+          <p>"Only the expensive ones."</p>
+          <p>"I paid five gold."</p>
+          <p>"Then someone at that shop was very bad at selling it." She gave him a sidelong glance, her mouth threatening to curve. "Or very good at getting rid of it."</p>
+          <p>By the time they reached the Adventurers' Guild, the morning rush was in full force. Adventurers crowded the entrance, some returning with mud on their boots, others heading out with packs and weapons already slung. The familiar noise rolled through the open doors like weather. Melena held one aside for him.</p>
+          <p>"I was coming in anyway. There's something I wanted to ask you about."</p>
+          <p>She led him past the counter to a smaller table against the side wall, away from the worst of the din. Maps and reports had been spread across it, weighted at the corners with a mug and a stray inkpot. Zillian recognised one of them at once: the rough sketch he had made of the hidden pattern in the Skow Vein.</p>
+          <p>Melena tapped it. "This is the mark you found?"</p>
+          <p>"It was cut into a crack deep in the rock, almost invisible unless you knew where to look." He hesitated. "I saw the same shape in the newspaper report about Cassian Voss."</p>
+          <p>"The eye above the inverted triangle," she said. "Yes. The guild has been comparing reports since yours came in. We've found similar carvings in several places."</p>
+          <p>"So it is the Iris faction?"</p>
+          <p>"That's what the symbol suggests." She straightened. "But a symbol tells us someone wants to be recognised — or wants us to think we know who left it. There have been more sightings of their work lately, and we've found them only because of these carvings. We still don't know who is actually in the Iris faction, or what they want."</p>
+          <p>An eye. Voss had worn one too, Zillian remembered — small, closed, fastened at the throat of his coat. He said nothing. A clasp was only a clasp, and he had learned to be careful about things that looked like answers.</p>
+          <p>He thought instead of the dark residue threaded through the vein, and of a creature whose armour had grown thick and blackened.</p>
+          <p>Melena's expression tightened. "There are rumours blood was used in the work at Voss's estate."</p>
+          <p>"The report only called the scene unnatural. Where did the blood rumours come from?"</p>
+          <p>"Some accounts point toward vampires. Others suggest something else entirely. We don't have proof tying any of it together, and the guild isn't in the habit of calling a rumour a conclusion."</p>
+          <p>"Could the vampires be behind it?"</p>
+          <p>"They could. So could someone borrowing their methods to mislead us. Until we know more, we keep every possibility open."</p>
+          <p>She gathered the reports into a neat stack. Her voice stayed even, but Zillian could see that the matter had unsettled her more than she was letting on. The guild might know more than it shared with F-rank adventurers. It did not, he suspected, know enough.</p>
+          <p>Then Melena turned to the main board, ran a finger down a column of notices, and pulled one free.</p>
+          <p>"This is why I wanted to catch you. A settlement on the western road has reported monsters breaking into farms and attacking travellers. Witnesses say they're covered in dark energy."</p>
+          <p>"Covered how?"</p>
+          <p>"They say it clings to them like smoke. The creatures have been driven out of the woods and into the fields. The local guards tried to push them back, but they're short of people and have already taken injuries."</p>
+          <p>She laid the notice on the table. It was a control assignment: drive the monsters away from the settlement and keep them from returning, long enough for the guards to regroup. There was little detail about how many creatures were involved — only a list of broken fences, overturned carts, and one badly injured farmer.</p>
+          <p>"Is this meant for someone at my rank?"</p>
+          <p>"On paper it's a low-rank mission. The danger is in the part nobody knows." Melena met his eyes. "You've seen that residue before. That doesn't make you an expert, and it doesn't mean the cause is the same. But you know to pay attention, and that counts for more than people think. Use your judgment. If the situation is worse than the report says, call for help. Don't be proud about it."</p>
+          <p>Zillian looked down at the notice. He could picture the road crowded with frightened families, carts piled with whatever they could carry, while something dark drove beasts toward them.</p>
+          <p>"I'll take it."</p>
+          <p>She held his gaze a moment longer, measuring. Then she nodded and marked the assignment to his card.</p>
+          <p>"Control them if you can. Don't chase them into unknown ground, and don't let this turn into a hunt. The goal is to make the area safe. Nothing more."</p>
+          <p>"I understand."</p>
+          <p>"Good. Take the western road. You'll find transport near the south gate."</p>
+          <p>He collected the notice and checked the details once more. When he looked up, Melena was already being hailed from the counter by an adventurer with a furious question about a delayed payment.</p>
+          <p>"Be careful, Zillian," she said over her shoulder, stepping away.</p>
+          <p>"I will."</p>
+          <div className="scene-break">✦ ✦ ✦</div>
+          <p>The streets had grown busier by the time he reached the south gate. Vendors called over the crowd, wheels clattered on stone, and high above, a cargo platform drifted between two buildings, dragging a slow-moving shadow across the road.</p>
+          <p>Near the gate, drivers were gathering passengers and shouting their destinations. Horse carts stood beside sturdier wagons drawn by drakks — broad-backed, scaled beasts with powerful legs and short, blunt horns. Some of the wagons were polished and well kept, with company names painted along their sides. Others had clearly seen years of road dust.</p>
+          <p>Zillian was reading the signs when a commotion broke out beside one narrow, battered cart.</p>
+          <p>Three men had cornered its driver against the wheel. One shoved him back against the spokes while another kicked his pack into the dirt. The drakk harnessed to the cart strained and stamped, its long neck twisting anxiously against the reins.</p>
+          <p>"Think you can steal our fares with your cheap rides?" one of the men snapped.</p>
+          <p>The driver tried to push himself upright. A blow sent him back down.</p>
+          <p>"Ah," said the sword, with unmistakable interest. "Finally. Something to do."</p>
+          <p>"No," Zillian murmured, and started forward anyway, one hand resting flat on the hilt to keep it quiet.</p>
+          <p>"Enough."</p>
+          <p>The men turned. One of them looked him over — the guild card at his belt, the sword, the travel pack — and gave a dismissive snort.</p>
+          <p>"Mind your business, boy."</p>
+          <p>Zillian looked at the man on the ground, then at the drakk, restless but holding its place beside the cart. It had not bolted. It had not kicked anyone, either, though it plainly could have.</p>
+          <p>"It's my business now."</p>
+          <p>For a moment, the men seemed to weigh whether the trouble was worth it. They took in his height, the sword, the way he had not moved back. One spat near the driver's feet, and then all three retreated, muttering, to the polished wagons on the far side of the road.</p>
+          <p>Zillian waited until they were gone before offering the driver a hand.</p>
+          <p>The man took it. He was bruised and trembling with exhaustion, but he got to his feet. His cart listed slightly to one side, its boards weathered, its wheels mismatched. The drakk lowered its head and nudged his shoulder, a surprisingly gentle gesture from something so heavily armoured.</p>
+          <p>"You all right?"</p>
+          <p>"I've been worse." The driver brushed dust from his coat, plainly embarrassed. "Thank you. You didn't have to—"</p>
+          <p>"You don't need to explain." Zillian glanced down the western road, then at the notice in his hand. "I'm heading west, to a settlement along the way. Can you take me?"</p>
+          <p>The man blinked, as if he had not expected the question. "I can. The cart isn't much to look at, but he's faster than he seems." He patted the drakk's neck. "And he likes the road."</p>
+          <p>"Then I'd like to hire you."</p>
+          <p>Surprise crossed the man's face first, then something closer to relief. "Truly?"</p>
+          <p>"Truly."</p>
+          <p>"Odell," the driver said, belatedly offering his hand. "And that's Pebble."</p>
+          <p>"Zillian."</p>
+          <p>Pebble snorted, as if to say that introductions were all well and good, but the road was waiting.</p>
+          <div className="scene-break">✦ ✦ ✦</div>
+          <p>They left the city behind in stages. First the walls, then the last scatter of rooftops, then the hills that rolled up to swallow Eleris whole until only the faint turning of the Spire's rings could be seen above them, catching the light long after everything else had gone.</p>
+          <p>Odell talked less than Zillian had expected. He seemed to be a man who had spent so many years alone on this road that conversation had become something he approached carefully, like a stream he was not sure would hold his weight. But somewhere past the third milestone, he began to loosen. He told Zillian that Pebble had been a runt, passed over by the big companies, bought for a pittance; that the larger wagons had never forgiven him for taking their eastern fares; that he did not mind. The road was long enough for everyone, he said. It was the people who made it narrow.</p>
+          <p>Zillian listened, one hand resting on the hilt of the sword, the other loosely at his chest where the locket lay warm against his skin.</p>
+          <p>The fields grew wider, the sky larger. Somewhere ahead, past the hills, farms were being broken open by things wrapped in smoke, and a guard post was running short of people to hold it. He turned the notice over once more in his mind, the list of fences and overturned carts and one injured farmer, and tried not to think too hard about what else it might not be telling him.</p>
+          <p>Behind them, Eleris faded into a smudge on the horizon.</p>
+          <p>Ahead, the road opened beneath a wide, bright sky, and the old cart rattled on toward the sunset, carrying him west.</p>
+      </div>
+    )
   }
 ];
