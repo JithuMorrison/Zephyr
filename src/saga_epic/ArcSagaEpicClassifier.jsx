@@ -19,6 +19,8 @@ export const storyHierarchy = {
     { number: 1, name: 'Gravity Arc' },
     { number: 2, name: 'Test Arc' },
     { number: 3, name: 'Coming Soon' },
+    { number: 4, name: 'Coming Soon' },
+    { number: 5, name: 'Coming Soon' },
     { number: 15, name: 'The Halwen Spiral' },
   ],
 };
@@ -110,7 +112,7 @@ export default function ArcSagaEpicClassifier({
               <TierButtons
                 items={storyHierarchy.arcs}
                 activeNumber={currentArcInfo.number}
-                limit={3}
+                limit={5}
                 prefix="A"
                 onChoose={selectArc}
                 omitNumber={previousArc?.number}

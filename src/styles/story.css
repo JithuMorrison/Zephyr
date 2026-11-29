@@ -245,6 +245,10 @@
   white-space: nowrap;
 }
 
+.story-page .story-tier-arcs .ch-btn:nth-child(n + 3) {
+  display: none;
+}
+
 .story-page .story-nav-details {
   flex: 0 0 auto;
   gap: 0.85rem;
@@ -829,21 +833,18 @@
     gap: 0.05rem;
   }
   .story-page .story-active-path {
-    font-size: 0.62rem;
+    font-size: 0.7rem;
     letter-spacing: 0;
   }
   .story-page .story-previous-arc,
   .story-page .chapter-list .ch-btn,
   .story-page .story-tier-options .ch-btn {
-    padding: 0.2rem 0.25rem;
-    font-size: 0.58rem;
+    padding: 0.16rem 0.22rem;
+    font-size: 0.62rem;
     letter-spacing: 0;
   }
-  .story-page .chapter-list .ch-btn:nth-child(n + 4) {
-    display: none;
-  }
-  .story-page .story-tier-epics .ch-btn:nth-child(n + 3) {
-    display: none;
+  .story-page .story-tier-arcs .ch-btn:nth-child(n + 3) {
+    display: inline-block;
   }
   .story-page .story-tier-options {
     gap: 0;
