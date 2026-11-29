@@ -757,12 +757,12 @@ export const chapters = [
           <p>The crystal chamber opened up without warning, the tunnel simply widening until it became a cavern glittering faintly with veins of pale blue crystal running through every surface. Kessa called a rest the moment they reached it, and half the group set to mining what they could reach while the other half simply sat, grateful for a stretch of ground that didn't argue with their footing.</p>
           <p>Zillian sat near a cluster of crystal outcroppings, catching his breath, and it was there that the voices started.</p>
           <p>Faint, at first. Papery, the way the garden's flowers had been, except colder somehow, older.</p>
-          <p>They've been moving through here again.</p>
-          <p>Growing something. Down deeper than we go.</p>
-          <p>We heard it, before. Something like a heartbeat that isn't a heart.</p>
-          <p>Will these people be safe?</p>
+          <p>"They've been moving through here again."</p>
+          <p>"Growing something. Down deeper than we go."</p>
+          <p>"We heard it, before. Something like a heartbeat that isn't a heart."</p>
+          <p>"Will these people be safe?"</p>
           <p>A pause, heavy with something that might have been the crystalline equivalent of a shrug.</p>
-          <p>Who knows.</p>
+          <p>"Who knows."</p>
           <p>Zillian went very still.</p>
           <p>He waited until Kessa and the others had drifted further into the mining, absorbed enough in the crystal seams that nobody was watching him, before he let his gaze go soft again and looked properly at the chamber's far wall.</p>
           <p>A thread of the same dark residue ran along one crack in the stone, so faint he'd have missed it entirely without the eye's help, tracing a path deeper into the rock rather than back the way they'd come.</p>
@@ -797,11 +797,11 @@ export const chapters = [
     sideImages: [],
     content: () => (
       <div className="prose">
-          <p>The sun was doing something rare for Eleris that morning — sitting plain and unbothered in a sky with nothing strange about it at all, no rings turning, no floating cargo, just an ordinary blue morning over a city that rarely allowed itself one. Zillian walked the streets toward the repair shop with his hands in his pockets and no particular hurry in his step, two days finally having passed the way the craftsman had promised.</p>
+          <p>The sun was doing something rare for Eleris that afternoon — sitting plain and unbothered in an ordinary blue sky, while the Gravity Spire’s rings turned beyond the rooftops and cargo drifted above the docks. It was a calm afternoon over a city that rarely allowed itself one. Zillian walked the streets toward the repair shop with his hands in his pockets and no particular hurry in his step, three days having passed since the craftsman promised the locket would be ready.</p>
           <p>The bell above the shop door announced him the same way it had the first time, and the first thing he saw wasn't the counter at all.</p>
           <p>It was the berserker.</p>
           <p>The big man was leaning against a shelf of half-finished ironwork, arms crossed, close enough to the doorway that Zillian nearly walked straight into him. For one long, unpleasant second neither of them said anything, and Zillian found himself doing the mental math of exits before the man's face split into something closer to recognition than menace.</p>
-          <p>"You," the big man said, and laughed — short, surprised, entirely unlike the fury Zillian remembered from the guild hall. "You're the one who dropped the board on me."</p>
+          <p>"You," the big man said, and laughed — short, surprised, entirely unlike the fury Zillian remembered from the guild hall. "You're the one who tipped the rack over."</p>
           <p>"I really did think the floor was uneven."</p>
           <p>"Sure you did." He didn't look angry about it, which was, if anything, more unsettling than if he had. "What are you doing in my father's shop?"</p>
           <p>"Your father's shop."</p>
@@ -812,21 +812,22 @@ export const chapters = [
           <p>"This one already knows me," Brogan said, entirely unbothered. "We've met."</p>
           <p>"Have you." The old man's eyes moved to Zillian, recognition dawning slower and quieter than his son's had. "Ah. The locket."</p>
           <p>"That's right."</p>
-          <p>"He's the one, Father — dropped a whole display rack on some idiot swinging at a smaller man, right in the middle of the guild hall. I was there. Best thing I've seen all month." Brogan said it with open admiration, as though the story only improved with retelling, and Zillian decided against correcting any part of it.</p>
+          <p>"He's the one, Father — tipped over a leaning rack when I was about to swing at a smaller man in the guild hall. I was the idiot with my fist up. Best thing I've seen all month." Brogan said it with open admiration, as though the story only improved with retelling, and Zillian decided against correcting any part of it.</p>
           <p>The old man arched an eyebrow at his son, then at Zillian, and seemed to decide the matter wasn't worth further comment. "My son's manners aside, welcome back." He set the cloth down and disappeared briefly behind the counter, and Zillian heard the soft click of a small drawer before the old man straightened again, something small and gleaming held carefully in one palm. "This is one of my better pieces, if I'm allowed to say so about my own work."</p>
           <p>He set it on the counter between them.</p>
           <p>The shard sat behind a thin pane of silver-worked glass now, held in a locket small enough to close in one hand, the hinge on the left exactly as promised, the whole thing polished until even its poor, uneven cut caught the shop's lamplight and threw a faint, stubborn rainbow across the wood.</p>
           <p>"Did I not say?" Brogan said, delighted, elbowing Zillian lightly enough that it barely qualified as a shove. "Everything in this shop is great. I told you."</p>
           <p>"You didn't tell me anything. I just walked in."</p>
           <p>"Details."</p>
-          <p>Zillian turned the locket over once, watching the rainbow shift and vanish and reappear as the angle changed, and found he didn't have much to say that wouldn't sound foolish out loud. He paid what was asked, which was less than he'd expected, and looped the chain once around his fingers before tucking it carefully inside his shirt rather than his satchel.</p>
+          <p>Zillian turned the locket over once, watching the rainbow shift and vanish and reappear as the angle changed, and found he didn't have much to say that wouldn't sound foolish out loud. He paid what was asked, which was less than he'd expected, fastened the chain around his neck, and tucked the locket beneath his shirt.</p>
           <p>"Come back anytime," the old man said, already turning back toward the curtain. "Preferably when my son isn't loitering by the door frightening people."</p>
-          <p>"I don't loiter," Brogan said, to no one in particular, and gave Zillian a friendly clap on the shoulder hard enough to nearly stagger him on the way out.</p>
+          <p>"I don't loiter, Father," Brogan said, and gave Zillian a friendly clap on the shoulder hard enough to nearly stagger him on the way out.</p>
           <div className="scene-break">✦ ✦ ✦</div>
           <p>The street outside hadn't fully shaken off the festival yet — a few lingering garlands still strung overhead, a vendor packing away unsold sweets with the particular weariness of someone who'd oversold their own optimism about Everfall's third day — but something else had settled over it too, a texture Zillian didn't like the shape of.</p>
           <p>Small knots of people stood clustered at corners, heads bent together over something none of them seemed to want to say too loudly. Two women outside a bakery had gone still mid-conversation, one of them gripping the other's sleeve like the words needed an anchor to keep from floating away entirely. A folded newspaper lay abandoned on a bench nearby, someone having clearly finished with it and left it for the next person out of habit rather than courtesy. Zillian picked it up more out of curiosity than intent.</p>
           <p><em>LORD CASSIAN VOSS FOUND DEAD IN HIS ESTATE — FOUL MANA SUSPECTED</em></p>
-          <p>He read the first lines twice. The details beneath the headline were thin — a body discovered by household staff, a scene the paper described only as "unnatural," an investigation already underway. But it was the smaller print further down that made the knot in his stomach tighten properly.</p>
+          <p>He read the first lines twice. The details beneath the headline were thin — a body discovered by household staff, a scene the paper described only as "unnatural," an investigation already underway. A short report said a symbol had been found carved into Count Voss’s body: an eye above an inverted triangle. It also said Count Voss was believed to have ties to the Iris faction.</p>
+          <p>Zillian read the description again. An eye above an inverted triangle. The same symbol he had seen carved into the rock in the Skow Vein.</p>
           <p>Witnesses report a red-haired man seen near the estate grounds in the days prior. The Guard has raised the bounty on the subject of last month's notice, believed connected.</p>
           <p>Zillian folded the paper back along its original crease, slower than the action required, and set it back down on the bench exactly where he'd found it.</p>
           <p>Around him, the gossip carried on in low, excited fragments — dark mana, they're saying, worse than any curse-killing in years — red hair, same as the poster, they say the number's doubled now — and none of it, as far as he could tell, was looking anywhere near him.</p>
@@ -844,21 +845,21 @@ export const chapters = [
           <p>"Past that's mostly theory, for a shop like mine. B-grade runs a hundred to three hundred, rare materials, real enhancement work. A-grade's a thousand and up, proper magical weapons, the kind adventurers tell stories about owning. S-grade's ten thousand or better, and I've never once had one cross this counter in twenty years of keeping it." She said it without any particular bitterness, just the plain accounting of a woman who knew exactly what tier of customer walked through her door. "Most of what you'll actually find on a rack like mine sits D-grade and below. C-grade's rare enough that I remember every single one I've ever sold."</p>
           <p>Zillian nodded along, only half-listening by the time he drifted toward the barrel of unwanted blades near the back, drawn by nothing he could have named out loud.</p>
           <p>One sword sat apart from the rust and neglect around it, plain-hilted, the blade itself dark in a way that didn't look like tarnish so much as a deliberate, unsettling choice of color.</p>
-          <p>Finally, a voice said, dry and weary and entirely too loud for how quiet the shop actually was. Someone who doesn't flinch on sight.</p>
+          <p>Finally, a voice said, dry and weary and entirely too loud for how quiet the shop actually was: "Someone who doesn't flinch on sight."</p>
           <p>Zillian went very still, the way he'd learned to go still around things that talked.</p>
           <p>"You're the one no one's buying."</p>
-          <p>Eight years, the sword said, with the specific, cultivated bitterness of something that had rehearsed this speech more times than it wanted to admit. Eight years in that barrel, and every single person who's picked me up puts me down the moment they hear the word demon. That's what they call me, you understand. Demon sword. As if I asked for that reputation.</p>
+          <p>"Eight years," the sword said, with the specific, cultivated bitterness of something that had rehearsed this speech more times than it wanted to admit. "Eight years in that barrel, and every single person who's picked me up puts me down the moment they hear the word demon. That's what they call me, you understand. Demon sword. As if I asked for that reputation."</p>
           <p>"Aren't you?"</p>
-          <p>I am a curse sword, it said, with the particular emphasis of something correcting an insult it had grown tired of correcting. There's a difference, whatever the street prefers to believe. Demon swords drain their wielder for spite, or hunger, or whatever nonsense the storytellers prefer. I don't drain anything. I simply require a wielder willing to actually use me, and I explain as much to every single person who comes close enough to hear it — which is precisely why nobody buys me. Explaining myself tends to be the fastest way to convince a customer to put me straight back down.</p>
+          <p>"I am a curse sword," it said, with the particular emphasis of something correcting an insult it had grown tired of correcting. "There's a difference, whatever the street prefers to believe. Demon swords drain their wielder for spite, or hunger, or whatever nonsense the storytellers prefer. I don't drain anything. I simply require a wielder willing to actually use me, and I explain as much to every single person who comes close enough to hear it — which is precisely why nobody buys me. Explaining myself tends to be the fastest way to convince a customer to put me straight back down."</p>
           <p>"You're doing it again right now."</p>
-          <p>And yet you haven't put me down.</p>
+          <p>"And yet you haven't put me down."</p>
           <p>Zillian looked at it a moment longer, turning the plain hilt once in his hand, and found he didn't much feel like arguing with the sword's logic.</p>
           <p>"How much?" he asked, over his shoulder, to the shopkeeper.</p>
           <p>She came over, took one look at what he was holding, and made a small, considering noise in her throat. "That old thing. Technically it's C-grade — good bones, some real craftsmanship under all that rust, worth fifty gold new, easy. But it's sat in that barrel eight years running, and nobody wants a sword everyone calls cursed, whatever the truth of it actually is. I'd have let it go for two gold just to clear the barrel." She considered him a moment, the way Mira had considered him over a mission flyer two days before. "You actually want it, though. I can tell. Five gold, and it's yours."</p>
           <p>"Five gold."</p>
-          <p>"Call it a fair price for something that's finally found someone willing to listen to it talk."</p>
+          <p>"Call it a fair price for a sword that's already got you talking to it."</p>
           <p>He paid it without arguing, and the sword, once it was properly in his hand and out of the barrel for good, seemed to settle in a way that felt almost like a held breath finally let go.</p>
-          <p>Thank you, it said, quieter now, some of the rehearsed bitterness gone out of it. You'll find my abilities are considerably better than eight years in a barrel would suggest, once I actually have a wielder to grow alongside. I'm a growth-type blade — whatever I am now, I promise you, is only the smallest part of what I'll eventually become.</p>
+          <p>"Thank you," it said, quieter now, some of the rehearsed bitterness gone out of it. "You'll find my abilities are considerably better than eight years in a barrel would suggest, once I actually have a wielder to grow alongside. I'm a growth-type blade — whatever I am now, I promise you, is only the smallest part of what I'll eventually become."</p>
           <p>"We'll see," Zillian said, and found, walking back out into the ordinary noise of the market with a curse sword at his hip and a locket against his chest, that for the first time since reading that newspaper, he didn't feel like he needed to file anything away at all.</p>
       </div>
     )
