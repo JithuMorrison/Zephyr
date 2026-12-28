@@ -80,7 +80,7 @@ export const chapters = [
           <p>His eyes opened onto a low wooden ceiling, warped grain running across it in long brown lines, and the knocking resolved itself into something else entirely — a bell, deep and unhurried, ringing out somewhere above deck.</p>
           <p>He was lying in a narrow berth wedged into the corner of a cabin that smelled like salt and tar and other people's boots. Sunlight came in slats through a shuttered porthole and lay across the floor in stripes. His shirt was damp with sweat, not blood, and when he reached back to touch his shoulder — out of habit, out of a dream already dissolving faster than he could hold onto it — there was nothing there. No claw marks. No forest.</p>
           <p>Just a satchel, still slung across his chest even in sleep, one hand resting on top of it like it had never let go.</p>
-          <p>“Port ahead!” someone bellowed from above, followed by the thunder of feet crossing planks. “Aurelios in sight! All hands topside, you lazy barnacles!”</p>
+          <p>“Port ahead!” someone bellowed from above, followed by the thunder of feet crossing planks. “Eleris in sight! All hands topside, you lazy barnacles!”</p>
           <p>He sat up slowly, working a knot out of his neck, and became aware that the small table bolted beside his berth had two faint, glowing eyes etched into its wood grain, and that those eyes were currently open and pointed at him.</p>
           <p>“Rough night?” the table asked, in the dry, unbothered voice of something that had asked the same question of several hundred other passengers. “You were mumbling. Also drooling. I’d apologize for listening, but I don’t have ears, so really that one’s on you.”</p>
           <p>Across the cabin, a folded deck chair leaning in the corner gave a long, creaking sigh, the wood equivalent of a groan.</p>
@@ -203,7 +203,7 @@ export const chapters = [
           <p>"Trim the hedges. Clear weeds. Look after a few plants. That's about the whole of it."</p>
           <p>"Who owns the mansion?"</p>
           <p>She paused — not long, barely a breath, but he noticed it. "Someone wealthy."</p>
-          <p>He looked down at the flyer again. It gave no name. No location beyond outside the city, west road. "That's vague."</p>
+          <p>He looked down at the flyer again. It gave no name. No location beyond outside the city, north road. "That's vague."</p>
           <p>Melena's fingers rested on the edge of the flyer. “There are rumours about the place.”</p>
           <p>“What kind of rumours?”</p>
           <p>She hesitated. “That it's haunted.”</p>
@@ -330,12 +330,12 @@ export const chapters = [
           <p>The priestess gave him a small nod, then continued on toward one of the side streets branching off the square, her shrine pendant catching the morning light as she disappeared around the corner.</p>
           <p>Zillian kept walking. He was warrior on the guild's ledger, and hadn't really chosen that so much as had it be the only word he'd had an answer for. He found himself wondering, briefly and without quite deciding to, what a god would make of an eye that saw colours nobody else seemed to see — whether warrior was even the right thing to bring in front of one. He didn't have coin to spare on the question today, and the mansion wasn't going to wait on it either. He set the thought aside, not gone, just put down for later, the way he'd left the shard on the craftsman's felt.</p>
           <p>Starfall Avenue. The eastern edge of the Spire.</p>
-          <p>He turned toward the west road, toward a mansion whose owner nobody in Eleris seemed willing to name.</p>
+          <p>He turned toward the north road, toward a mansion whose owner nobody in Eleris seemed willing to name.</p>
           <div className="scene-break">✦ ✦ ✦</div>
           <p>Elsewhere in the city, in a quarter where the gravity lanterns burned lower and the streets emptied earlier, a hooded figure walked alone beneath a colonnade of pale stone.</p>
           <p>He stopped where the light fell least, and drew the hood back.</p>
           <p>The hair beneath it was red — deep and unmistakable.</p>
-          <p>He reached inside his coat and pulled out a small, weathered picture. held it beneath the faint lantern light.</p>
+          <p>He reached inside his coat and pulled out a small, weathered picture, then held it beneath the faint lantern light.</p>
           <p>The man in the picture looked to be somewhere in his forties, perhaps forty-five. His skin was unnaturally pale, his features sharp and finely cut, with smooth skin that seemed almost untouched by age. His eyes were a deep crimson, and slightly pointed ears showed through his neatly arranged hair.</p>
           <p>He was dressed like a nobleman of an old and wealthy house — a long charcoal and burgundy coat, high-collared and elegant, fastened with a clasp shaped like a closed eye. A plain dark ring rested on one finger, while an intricate insignia adorned his chest.</p>
           <p>There was something unsettling about him. Not because he looked monstrous. Because he didn't.</p>
@@ -355,7 +355,7 @@ export const chapters = [
     sideImages: [],
     content: () => (
       <div className="prose">
-          <p>The cart let him off where the road stopped pretending to be a road — packed dirt giving way to something narrower, hedged on both sides, the noise of the city already thinned to almost nothing behind him. The driver didn't wait for a tip or a thank-you. He turned the horse around before Zillian had even finished stepping down, like the west road wasn't somewhere he cared to sit idle, and left him standing alone with the dust still settling around his boots.</p>
+          <p>The cart let him off where the road stopped pretending to be a road — packed dirt giving way to something narrower, hedged on both sides, the noise of the city already thinned to almost nothing behind him. The driver didn't wait for a tip or a thank-you. He turned the horse around before Zillian had even finished stepping down, like the north road wasn't somewhere he cared to sit idle, and left him standing alone with the dust still settling around his boots.</p>
           <p>Zillian walked the rest of it. The hedges on either side grew taller as the drive wound on, thick and dark green, trimmed with a precision that felt almost mathematical, and somewhere past the second bend the city noise gave out entirely, replaced by nothing at all — no birdsong, no wind through the leaves, just the small, private sound of his own footsteps on packed dirt.</p>
           <p>The mansion stood at the end of a long gravel drive, and it took Zillian a moment to understand what was bothering him about it, because nothing about it was wrong exactly. It was large. Old, in the particular way that suggested money rather than neglect — dark stone softened at the corners by ivy that had clearly been allowed to grow there on purpose, tall windows catching the morning light at precise, even intervals, a roofline that hadn't sagged an inch in however many decades it had been standing. Everything about it was elegant. Everything about it was well kept.</p>
           <p>It was also, he realized, far too quiet.</p>
@@ -922,9 +922,8 @@ export const chapters = [
           <p>"They could. So could someone borrowing their methods to mislead us. Until we know more, we keep every possibility open."</p>
           <p>She gathered the reports into a neat stack. Her voice stayed even, but Zillian could see that the matter had unsettled her more than she was letting on. The guild might know more than it shared with F-rank adventurers. It did not, he suspected, know enough.</p>
           <p>Then Melena turned to the main board, ran a finger down a column of notices, and pulled one free.</p>
-          <p>"This is why I wanted to catch you. A settlement on the western road has reported monsters breaking into farms and attacking travellers. Witnesses say they're covered in dark energy."</p>
-          <p>"Covered how?"</p>
-          <p>"They say it clings to them like smoke. The creatures have been driven out of the woods and into the fields. The local guards tried to push them back, but they're short of people and have already taken injuries."</p>
+          <p>"This is why I wanted to catch you. A settlement in Averakos has reported monsters breaking into farms and attacking travellers. Witnesses say they're covered in dark energy."</p>
+          <p>"It clings to them like smoke. The creatures have been driven out of the woods and into the fields. The local guards tried to push them back, but they're short of people and have already taken injuries."</p>
           <p>She laid the notice on the table. It was a control assignment: drive the monsters away from the settlement and keep them from returning, long enough for the guards to regroup. There was little detail about how many creatures were involved — only a list of broken fences, overturned carts, and one badly injured farmer.</p>
           <p>"Is this meant for someone at my rank?"</p>
           <p>"On paper it's a low-rank mission. The danger is in the part nobody knows." Melena met his eyes. "You've seen that residue before. That doesn't make you an expert, and it doesn't mean the cause is the same. But you know to pay attention, and that counts for more than people think. Use your judgment. If the situation is worse than the report says, call for help. Don't be proud about it."</p>
@@ -933,7 +932,8 @@ export const chapters = [
           <p>She held his gaze a moment longer, measuring. Then she nodded and marked the assignment to his card.</p>
           <p>"Control them if you can. Don't chase them into unknown ground, and don't let this turn into a hunt. The goal is to make the area safe. Nothing more."</p>
           <p>"I understand."</p>
-          <p>"Good. Take the western road. You'll find transport near the south gate."</p>
+          <p>"So, where is Averakos?"</p>
+          <p>"Take the western road to Maronis, a viscounty. From there, a northern road skirts Veyholm, a marquessate, and leads to Averakos. That's the barony you're headed for. You'll find transport near the west gate."</p>
           <p>He collected the notice and checked the details once more. When he looked up, Melena was already being hailed from the counter by an adventurer with a furious question about a delayed payment.</p>
           <p>"Be careful, Zillian," she said over her shoulder, stepping away.</p>
           <p>"I will."</p>
@@ -985,7 +985,7 @@ export const chapters = [
       <div className="prose">
           <p>They travelled until the sunset had thinned to a narrow band of copper behind the hills.</p>
           <p>For a while, the road held the last of the day in its dust. Pebble's quick, steady steps sent little clouds drifting behind the cart, and the wheels kept up a familiar clatter over the ruts. The fields on either side darkened from green to blue, then to a deeper shade that seemed to swallow the fences and scattered trees one by one.</p>
-          <p>Zillian sat on the back bench with the mission notice folded in his pocket. The settlement was still some distance away. They had passed no one for nearly an hour, only a pair of empty wagons heading toward the city and a shepherd guiding his animals home before nightfall.</p>
+          <p>Zillian sat on the back bench with the mission notice folded in his pocket. The settlement in Averakos was still some distance away. They had passed no one for nearly an hour, only a pair of empty wagons heading toward the city and a shepherd guiding his animals home before nightfall.</p>
           <p>Odell kept one hand on the reins. He hummed now and then, never quite the same tune twice. Pebble's ears flicked at every sound, and the drakk's broad tail swung behind him with the easy rhythm of a creature who knew the road better than its map.</p>
           <p>“Does he always move this quickly?” Zillian asked.</p>
           <p>“When he wants to.” Odell gave the reins a small adjustment. “Some drakks pull harder. Pebble just likes getting somewhere. You can tell the difference if you watch his ears. When they're forward, he has a destination in mind. When they start wandering, he'd rather stop and eat every bush we pass.”</p>
@@ -1095,3 +1095,9 @@ export const chapters = [
     )
   }
 ];
+
+
+
+
+
+
